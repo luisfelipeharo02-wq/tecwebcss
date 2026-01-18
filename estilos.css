@@ -1,0 +1,33 @@
+/* estilos.css */
+
+/* Importamos la fuente de Google */
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;700&display=swap');
+
+body {
+    font-family: 'Arial', sans-serif, system-ui;
+    background-color: #f8f9fa; /* Gris muy claro de Bootstrap */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1; /* Empuja el footer hacia abajo */
+}
+
+/* Color personalizado HTML5 (Para no editar Bootstrap) */
+.text-html5 { color: #E34F26; }
+.bg-html5 { background-color: #E34F26; color: white; }
+.border-html5 { border-color: #E34F26 !important; }
+
+/* Ajuste para que el Carousel se vea bien */
+.carousel-item {
+    height: 400px;
+    background-color: #212529; /* Fondo oscuro por si la imagen no carga */
+    position: relative;
+}
+.carousel-item img {
+    object-fit: cover;
+    height: 100%;
+    opacity: 0.6; /* Oscurecer imagen para que se lea el texto */
+}

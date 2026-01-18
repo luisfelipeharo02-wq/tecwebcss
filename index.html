@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>Evolución HTML - Inicio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top border-bottom border-4 border-html5">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html">
+                    <i class="fa-brands fa-html5 text-html5 fa-lg"></i> Evolución HTML
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto text-uppercase small fw-bold">
+                        <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="historia.html">Historia</a></li>
+                        <li class="nav-item"><a class="nav-link" href="ventajas.html">Ventajas</a></li>
+                        <li class="nav-item"><a class="nav-link" href="comparativa.html">Comparativa</a></li>
+                        <li class="nav-item"><a class="nav-link btn btn-outline-light ms-lg-3 mt-2 mt-lg-0" href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sliderPrincipal" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#sliderPrincipal" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#sliderPrincipal" data-bs-slide-to="1"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="img/coding.jpg" class="d-block w-100" alt="Código">
+                    <div class="carousel-caption d-none d-md-block text-start">
+                        <h2 class="display-4 fw-bold">De Texto Plano a Aplicaciones Web</h2>
+                        <p class="fs-4">Descubre cómo HTML5 revolucionó la forma en que interactuamos con internet.</p>
+                        <a href="historia.html" class="btn btn-html5 btn-lg mt-3 bg-html5 border-0">Ver Historia</a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="img/design.jpg" class="d-block w-100" alt="Conectividad">
+                    <div class="carousel-caption d-none d-md-block text-start">
+                        <h2 class="display-4 fw-bold">Semántica y Accesibilidad</h2>
+                        <p class="fs-4">Una web construida para todos, entendible por humanos y máquinas.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#sliderPrincipal" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#sliderPrincipal" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </section>
+
+        <section class="container my-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="fw-bold mb-3">Bienvenidos a la <span class="text-html5">Web Moderna</span></h1>
+                    <p class="lead text-muted">HTML5 no es solo una actualización, es un cambio de paradigma. Permite video nativo, geolocalización y almacenamiento local sin depender de plugins de terceros.</p>
+                    <a href="ventajas.html" class="btn btn-outline-dark">Leer Beneficios</a>
+                </div>
+                <div class="col-lg-6 mt-4 mt-lg-0 text-center">
+                    <i class="fa-brands fa-html5 text-secondary" style="font-size: 10rem; opacity: 0.2;"></i>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white py-4 mt-auto">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2026 Proyecto Evolución HTML. Desarrollado con Bootstrap 5.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
